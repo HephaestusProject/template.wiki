@@ -94,3 +94,4 @@ How to Use)
 2. [https://github.com/pytorch/serve/tree/master/examples/Huggingface_Transformers](https://github.com/pytorch/serve/tree/master/examples/Huggingface_Transformers)
 
 문제사항: toerchserve의 dockerfile을 그대로사용하면 transformer 등 별도 패키지를 재설치해야할 수 있음
+(https://github.com/pytorch/serve/blob/master/docker/Dockerfile)
